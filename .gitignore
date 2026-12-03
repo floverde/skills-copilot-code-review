@@ -1,4 +1,9 @@
 ####
+#### IntelliJ IDE
+####
+.idea/
+
+####
 #### Python - https://github.com/github/gitignore/blob/main/Python.gitignore
 ####
 
